@@ -51,7 +51,7 @@ extern "C" int ms5837_main(int argc, char *argv[])
 {
 	using ThisDriver = MS5837;
 	BusCLIArguments cli{true, false};
-	cli.default_i2c_frequency = 400000;
+	cli.default_i2c_frequency = 100000;
 	uint16_t dev_type_driver = DRV_BARO_DEVTYPE_MS5837;
 
 	const char *verb = cli.parseDefaultArguments(argc, argv);

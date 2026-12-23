@@ -17,3 +17,6 @@ spl06 -I -a 0x77 start
 
 # External mag
 qmc5883l -I -a 0x0D -R 4 start
+
+# External water depth sensor (WT-DP03 / MS5837 on external I2C1, 0x76 @ 100 kHz)
+ms5837 -X -b 1 -f 100 start
